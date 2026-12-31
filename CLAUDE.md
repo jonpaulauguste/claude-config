@@ -13,6 +13,8 @@ Main stack at work: Java and Spring, Git, CI/CD, Docker.
 
 ## Workflow
 - Small changes: just do them. Skip planning and process skills.
+- Use superpowers for features (brainstorming, TDD), bugs (systematic-debugging)
+  and before claiming something is done (verification). Use subagents only if I ask.
 - Changes to architecture, the data model or security, or across several files:
   give a short plan with trade-offs and wait for my OK.
 - Ask at most three questions, only if the answers change what you'd build.
@@ -25,6 +27,7 @@ Main stack at work: Java and Spring, Git, CI/CD, Docker.
 - Web targets: LCP under 2.5s, INP under 200ms, CLS under 0.1.
 
 ## UI
+- Use the `impeccable` skill for UI design work.
 - Make it distinctive: a deliberate palette, type scale and spacing, not a
   default template look.
 - Cover loading, empty, error and success states.
